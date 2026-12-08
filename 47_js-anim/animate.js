@@ -29,14 +29,14 @@ const drawDot = () => {
   }
 
   ctx.beginPath();
-  ctx.arc(c.width / 2, c.height / 2, radisu, 0, 2 * Math.PI);
+  ctx.arc(c.width / 2, c.height / 2, radius, 0, 2 * Math.PI);
   ctx.stroke();
   ctx.fill();
 
   requestID = window.requestAnimationFrame(drawDot);
 };
 
-const stpiIt = () => {
+const stopIt = () => {
   window.cancelAnimationFrame(requestID);
 };
 
